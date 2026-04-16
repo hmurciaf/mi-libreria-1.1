@@ -280,6 +280,10 @@ public abstract class ListaEnlazada<T> {
         return old;
     }
 
+    public Nodo<T> head() {
+        return head;
+    }
+
     public int size() {
         return size;
     }
